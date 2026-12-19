@@ -1,0 +1,9 @@
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.5
+lightgbm>=4.5
+xgboost>=2.1
+shap>=0.46
+pyreadr>=0.5
+matplotlib>=3.8
